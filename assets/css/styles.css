@@ -97,6 +97,22 @@ body {
   .gallery-grid img { height: 240px; }
 }
 
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+  .min-vh-75 { min-height: 60vh; }
+  .hero .display-5 { font-size: 1.85rem; }
+  .hero .lead { font-size: 1rem; }
+  .hero .d-flex.gap-3 > a { width: 100%; }
+  .gallery-grid img { height: 160px; }
+  .pricing-card .display-6 { font-size: 2rem; }
+  .navbar .navbar-brand span { font-size: 1.05rem; }
+  .whatsapp-float { right: 12px; bottom: 12px; width: 52px; height: 52px; font-size: 1.4rem; }
+}
+
+@media (max-width: 575.98px) {
+  section.py-5 { padding-top: 2.25rem !important; padding-bottom: 2.25rem !important; }
+}
+
 /* Reveal animations */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .5s ease, transform .6s ease; }
 .reveal.in-view { opacity: 1; transform: none; }
